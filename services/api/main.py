@@ -5,6 +5,8 @@ import json,os,re
 from pathlib import Path
 from fastapi import FastAPI,HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 def load_catalogue():return json.loads((Path(__file__).parent/"data/catalogue.json").read_text())
 P=load_catalogue();BY={p["id"]:p for p in P}
@@ -181,3 +183,19 @@ def quiz_result(a:Ans):
     for p in sorted([p for p in P if p["stock"]>0],key=lambda p:-(score(p,c)+3*(p["colour"] in col))):
         if p["name"] not in seen:seen.add(p["name"]);r.append(p)
     return{"profile":{"name":n,"desc":d,"styles":top,"colours":sorted(set(col))},"products":r[:8],"collection":cn}
+
+dist_dir = Path(__file__).resolve().parents[2] / "apps" / "storefront" / "dist"
+if dist_dir.is_dir():
+    dist_dir = dist_dir.resolve()
+    app.mount("/assets", StaticFiles(directory=str(dist_dir / "assets")), name="assets")
+
+    @app.get("/{path:path}")
+    def serve_frontend(path: str):
+        requested = (dist_dir / path).resolve()
+        try:
+            requested.relative_to(dist_dir)
+        except ValueError:
+            return FileResponse(dist_dir / "index.html")
+        if requested.is_file():
+            return FileResponse(requested)
+        return FileResponse(dist_dir / "index.html")
