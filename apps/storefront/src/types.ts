@@ -1,0 +1,1 @@
+export type Product={id:string;name:string;category:string;kind:string;colour:string;colour_hex:string;material:string;styles:string[];rooms:string[];price:number;stock:number;description:string;images:string[];new:boolean;bestseller:boolean}

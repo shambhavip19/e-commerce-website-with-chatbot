@@ -1,0 +1,2246 @@
+[
+ {
+  "id": "mm-001",
+  "kind": "chair",
+  "name": "Accent Armchair",
+  "category": "Furniture",
+  "colour": "Sky Blue",
+  "colour_hex": "#9DB8CC",
+  "material": "oak and boucle",
+  "styles": [
+   "modern",
+   "boho"
+  ],
+  "rooms": [
+   "living room",
+   "bedroom",
+   "workspace"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 6499,
+  "stock": 9,
+  "new": false,
+  "bestseller": true,
+  "description": "Accent Armchair in sky blue, crafted from oak and boucle. A modern piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-001-1.svg",
+   "/img/mm-001-2.svg"
+  ]
+ },
+ {
+  "id": "mm-002",
+  "kind": "chair",
+  "name": "Accent Armchair",
+  "category": "Furniture",
+  "colour": "Sand",
+  "colour_hex": "#D2BC98",
+  "material": "oak and boucle",
+  "styles": [
+   "modern",
+   "boho"
+  ],
+  "rooms": [
+   "living room",
+   "bedroom",
+   "workspace"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 10099,
+  "stock": 8,
+  "new": false,
+  "bestseller": true,
+  "description": "Accent Armchair in sand, crafted from oak and boucle. A modern piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-002-1.svg",
+   "/img/mm-002-2.svg"
+  ]
+ },
+ {
+  "id": "mm-003",
+  "kind": "chair",
+  "name": "Accent Armchair",
+  "category": "Furniture",
+  "colour": "Cocoa",
+  "colour_hex": "#6B5144",
+  "material": "oak and boucle",
+  "styles": [
+   "modern",
+   "boho"
+  ],
+  "rooms": [
+   "living room",
+   "bedroom",
+   "workspace"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 6699,
+  "stock": 6,
+  "new": false,
+  "bestseller": true,
+  "description": "Accent Armchair in cocoa, crafted from oak and boucle. A modern piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-003-1.svg",
+   "/img/mm-003-2.svg"
+  ]
+ },
+ {
+  "id": "mm-004",
+  "kind": "chair",
+  "name": "Accent Armchair",
+  "category": "Furniture",
+  "colour": "Ivory",
+  "colour_hex": "#EDE4D3",
+  "material": "oak and boucle",
+  "styles": [
+   "modern",
+   "boho"
+  ],
+  "rooms": [
+   "living room",
+   "bedroom",
+   "workspace"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 7799,
+  "stock": 40,
+  "new": false,
+  "bestseller": false,
+  "description": "Accent Armchair in ivory, crafted from oak and boucle. A modern piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-004-1.svg",
+   "/img/mm-004-2.svg"
+  ]
+ },
+ {
+  "id": "mm-005",
+  "kind": "table",
+  "name": "Round Side Table",
+  "category": "Furniture",
+  "colour": "Cocoa",
+  "colour_hex": "#6B5144",
+  "material": "oak",
+  "styles": [
+   "minimal",
+   "japandi"
+  ],
+  "rooms": [
+   "living room",
+   "bedroom"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 4199,
+  "stock": 21,
+  "new": false,
+  "bestseller": false,
+  "description": "Round Side Table in cocoa, crafted from oak. A minimal piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-005-1.svg",
+   "/img/mm-005-2.svg"
+  ]
+ },
+ {
+  "id": "mm-006",
+  "kind": "table",
+  "name": "Round Side Table",
+  "category": "Furniture",
+  "colour": "Ivory",
+  "colour_hex": "#EDE4D3",
+  "material": "oak",
+  "styles": [
+   "minimal",
+   "japandi"
+  ],
+  "rooms": [
+   "living room",
+   "bedroom"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 4299,
+  "stock": 14,
+  "new": true,
+  "bestseller": false,
+  "description": "Round Side Table in ivory, crafted from oak. A minimal piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-006-1.svg",
+   "/img/mm-006-2.svg"
+  ]
+ },
+ {
+  "id": "mm-007",
+  "kind": "table",
+  "name": "Round Side Table",
+  "category": "Furniture",
+  "colour": "Sand",
+  "colour_hex": "#D2BC98",
+  "material": "oak",
+  "styles": [
+   "minimal",
+   "japandi"
+  ],
+  "rooms": [
+   "living room",
+   "bedroom"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 2699,
+  "stock": 38,
+  "new": false,
+  "bestseller": false,
+  "description": "Round Side Table in sand, crafted from oak. A minimal piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-007-1.svg",
+   "/img/mm-007-2.svg"
+  ]
+ },
+ {
+  "id": "mm-008",
+  "kind": "table",
+  "name": "Round Side Table",
+  "category": "Furniture",
+  "colour": "Sage",
+  "colour_hex": "#A9B79B",
+  "material": "oak",
+  "styles": [
+   "minimal",
+   "japandi"
+  ],
+  "rooms": [
+   "living room",
+   "bedroom"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 4499,
+  "stock": 37,
+  "new": false,
+  "bestseller": false,
+  "description": "Round Side Table in sage, crafted from oak. A minimal piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-008-1.svg",
+   "/img/mm-008-2.svg"
+  ]
+ },
+ {
+  "id": "mm-009",
+  "kind": "table",
+  "name": "Oak Coffee Table",
+  "category": "Furniture",
+  "colour": "Terracotta",
+  "colour_hex": "#B5654A",
+  "material": "solid oak",
+  "styles": [
+   "classic",
+   "japandi",
+   "minimal"
+  ],
+  "rooms": [
+   "living room"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 6999,
+  "stock": 18,
+  "new": true,
+  "bestseller": false,
+  "description": "Oak Coffee Table in terracotta, crafted from solid oak. A classic piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-009-1.svg",
+   "/img/mm-009-2.svg"
+  ]
+ },
+ {
+  "id": "mm-010",
+  "kind": "table",
+  "name": "Oak Coffee Table",
+  "category": "Furniture",
+  "colour": "Cocoa",
+  "colour_hex": "#6B5144",
+  "material": "solid oak",
+  "styles": [
+   "classic",
+   "japandi",
+   "minimal"
+  ],
+  "rooms": [
+   "living room"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 8999,
+  "stock": 31,
+  "new": true,
+  "bestseller": false,
+  "description": "Oak Coffee Table in cocoa, crafted from solid oak. A classic piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-010-1.svg",
+   "/img/mm-010-2.svg"
+  ]
+ },
+ {
+  "id": "mm-011",
+  "kind": "table",
+  "name": "Oak Coffee Table",
+  "category": "Furniture",
+  "colour": "Sky Blue",
+  "colour_hex": "#9DB8CC",
+  "material": "solid oak",
+  "styles": [
+   "classic",
+   "japandi",
+   "minimal"
+  ],
+  "rooms": [
+   "living room"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 5899,
+  "stock": 13,
+  "new": false,
+  "bestseller": true,
+  "description": "Oak Coffee Table in sky blue, crafted from solid oak. A classic piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-011-1.svg",
+   "/img/mm-011-2.svg"
+  ]
+ },
+ {
+  "id": "mm-012",
+  "kind": "table",
+  "name": "Oak Coffee Table",
+  "category": "Furniture",
+  "colour": "Golden",
+  "colour_hex": "#C9A24B",
+  "material": "solid oak",
+  "styles": [
+   "classic",
+   "japandi",
+   "minimal"
+  ],
+  "rooms": [
+   "living room"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 8999,
+  "stock": 7,
+  "new": false,
+  "bestseller": false,
+  "description": "Oak Coffee Table in golden, crafted from solid oak. A classic piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-012-1.svg",
+   "/img/mm-012-2.svg"
+  ]
+ },
+ {
+  "id": "mm-013",
+  "kind": "vase",
+  "name": "Arch Ceramic Vase",
+  "category": "Vases & Planters",
+  "colour": "Golden",
+  "colour_hex": "#C9A24B",
+  "material": "ceramic",
+  "styles": [
+   "minimal",
+   "japandi"
+  ],
+  "rooms": [
+   "living room",
+   "entryway"
+  ],
+  "occasions": [
+   "housewarming",
+   "gifting"
+  ],
+  "price": 2099,
+  "stock": 32,
+  "new": true,
+  "bestseller": true,
+  "description": "Arch Ceramic Vase in golden, crafted from ceramic. A minimal piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-013-1.svg",
+   "/img/mm-013-2.svg"
+  ]
+ },
+ {
+  "id": "mm-014",
+  "kind": "vase",
+  "name": "Arch Ceramic Vase",
+  "category": "Vases & Planters",
+  "colour": "Sky Blue",
+  "colour_hex": "#9DB8CC",
+  "material": "ceramic",
+  "styles": [
+   "minimal",
+   "japandi"
+  ],
+  "rooms": [
+   "living room",
+   "entryway"
+  ],
+  "occasions": [
+   "housewarming",
+   "gifting"
+  ],
+  "price": 1399,
+  "stock": 7,
+  "new": true,
+  "bestseller": false,
+  "description": "Arch Ceramic Vase in sky blue, crafted from ceramic. A minimal piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-014-1.svg",
+   "/img/mm-014-2.svg"
+  ]
+ },
+ {
+  "id": "mm-015",
+  "kind": "vase",
+  "name": "Arch Ceramic Vase",
+  "category": "Vases & Planters",
+  "colour": "Sage",
+  "colour_hex": "#A9B79B",
+  "material": "ceramic",
+  "styles": [
+   "minimal",
+   "japandi"
+  ],
+  "rooms": [
+   "living room",
+   "entryway"
+  ],
+  "occasions": [
+   "housewarming",
+   "gifting"
+  ],
+  "price": 2199,
+  "stock": 31,
+  "new": true,
+  "bestseller": false,
+  "description": "Arch Ceramic Vase in sage, crafted from ceramic. A minimal piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-015-1.svg",
+   "/img/mm-015-2.svg"
+  ]
+ },
+ {
+  "id": "mm-016",
+  "kind": "vase",
+  "name": "Arch Ceramic Vase",
+  "category": "Vases & Planters",
+  "colour": "Terracotta",
+  "colour_hex": "#B5654A",
+  "material": "ceramic",
+  "styles": [
+   "minimal",
+   "japandi"
+  ],
+  "rooms": [
+   "living room",
+   "entryway"
+  ],
+  "occasions": [
+   "housewarming",
+   "gifting"
+  ],
+  "price": 2199,
+  "stock": 32,
+  "new": false,
+  "bestseller": false,
+  "description": "Arch Ceramic Vase in terracotta, crafted from ceramic. A minimal piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-016-1.svg",
+   "/img/mm-016-2.svg"
+  ]
+ },
+ {
+  "id": "mm-017",
+  "kind": "vase",
+  "name": "Fluted Bud Vase",
+  "category": "Vases & Planters",
+  "colour": "Cocoa",
+  "colour_hex": "#6B5144",
+  "material": "stoneware",
+  "styles": [
+   "modern",
+   "minimal"
+  ],
+  "rooms": [
+   "dining",
+   "living room"
+  ],
+  "occasions": [
+   "gifting"
+  ],
+  "price": 499,
+  "stock": 28,
+  "new": false,
+  "bestseller": false,
+  "description": "Fluted Bud Vase in cocoa, crafted from stoneware. A modern piece that suits the dining; a good pick for gifting.",
+  "images": [
+   "/img/mm-017-1.svg",
+   "/img/mm-017-2.svg"
+  ]
+ },
+ {
+  "id": "mm-018",
+  "kind": "vase",
+  "name": "Fluted Bud Vase",
+  "category": "Vases & Planters",
+  "colour": "Ivory",
+  "colour_hex": "#EDE4D3",
+  "material": "stoneware",
+  "styles": [
+   "modern",
+   "minimal"
+  ],
+  "rooms": [
+   "dining",
+   "living room"
+  ],
+  "occasions": [
+   "gifting"
+  ],
+  "price": 499,
+  "stock": 28,
+  "new": false,
+  "bestseller": false,
+  "description": "Fluted Bud Vase in ivory, crafted from stoneware. A modern piece that suits the dining; a good pick for gifting.",
+  "images": [
+   "/img/mm-018-1.svg",
+   "/img/mm-018-2.svg"
+  ]
+ },
+ {
+  "id": "mm-019",
+  "kind": "vase",
+  "name": "Fluted Bud Vase",
+  "category": "Vases & Planters",
+  "colour": "Sand",
+  "colour_hex": "#D2BC98",
+  "material": "stoneware",
+  "styles": [
+   "modern",
+   "minimal"
+  ],
+  "rooms": [
+   "dining",
+   "living room"
+  ],
+  "occasions": [
+   "gifting"
+  ],
+  "price": 799,
+  "stock": 20,
+  "new": false,
+  "bestseller": false,
+  "description": "Fluted Bud Vase in sand, crafted from stoneware. A modern piece that suits the dining; a good pick for gifting.",
+  "images": [
+   "/img/mm-019-1.svg",
+   "/img/mm-019-2.svg"
+  ]
+ },
+ {
+  "id": "mm-020",
+  "kind": "vase",
+  "name": "Fluted Bud Vase",
+  "category": "Vases & Planters",
+  "colour": "Sky Blue",
+  "colour_hex": "#9DB8CC",
+  "material": "stoneware",
+  "styles": [
+   "modern",
+   "minimal"
+  ],
+  "rooms": [
+   "dining",
+   "living room"
+  ],
+  "occasions": [
+   "gifting"
+  ],
+  "price": 1099,
+  "stock": 17,
+  "new": true,
+  "bestseller": true,
+  "description": "Fluted Bud Vase in sky blue, crafted from stoneware. A modern piece that suits the dining; a good pick for gifting.",
+  "images": [
+   "/img/mm-020-1.svg",
+   "/img/mm-020-2.svg"
+  ]
+ },
+ {
+  "id": "mm-021",
+  "kind": "planter",
+  "name": "Terracotta Planter",
+  "category": "Vases & Planters",
+  "colour": "Sand",
+  "colour_hex": "#D2BC98",
+  "material": "terracotta",
+  "styles": [
+   "boho",
+   "classic"
+  ],
+  "rooms": [
+   "living room",
+   "entryway"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 1499,
+  "stock": 14,
+  "new": true,
+  "bestseller": true,
+  "description": "Terracotta Planter in sand, crafted from terracotta. A boho piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-021-1.svg",
+   "/img/mm-021-2.svg"
+  ]
+ },
+ {
+  "id": "mm-022",
+  "kind": "planter",
+  "name": "Terracotta Planter",
+  "category": "Vases & Planters",
+  "colour": "Sage",
+  "colour_hex": "#A9B79B",
+  "material": "terracotta",
+  "styles": [
+   "boho",
+   "classic"
+  ],
+  "rooms": [
+   "living room",
+   "entryway"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 1399,
+  "stock": 39,
+  "new": false,
+  "bestseller": true,
+  "description": "Terracotta Planter in sage, crafted from terracotta. A boho piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-022-1.svg",
+   "/img/mm-022-2.svg"
+  ]
+ },
+ {
+  "id": "mm-023",
+  "kind": "planter",
+  "name": "Terracotta Planter",
+  "category": "Vases & Planters",
+  "colour": "Golden",
+  "colour_hex": "#C9A24B",
+  "material": "terracotta",
+  "styles": [
+   "boho",
+   "classic"
+  ],
+  "rooms": [
+   "living room",
+   "entryway"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 1599,
+  "stock": 6,
+  "new": false,
+  "bestseller": false,
+  "description": "Terracotta Planter in golden, crafted from terracotta. A boho piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-023-1.svg",
+   "/img/mm-023-2.svg"
+  ]
+ },
+ {
+  "id": "mm-024",
+  "kind": "planter",
+  "name": "Terracotta Planter",
+  "category": "Vases & Planters",
+  "colour": "Ivory",
+  "colour_hex": "#EDE4D3",
+  "material": "terracotta",
+  "styles": [
+   "boho",
+   "classic"
+  ],
+  "rooms": [
+   "living room",
+   "entryway"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 1399,
+  "stock": 28,
+  "new": true,
+  "bestseller": false,
+  "description": "Terracotta Planter in ivory, crafted from terracotta. A boho piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-024-1.svg",
+   "/img/mm-024-2.svg"
+  ]
+ },
+ {
+  "id": "mm-025",
+  "kind": "planter",
+  "name": "Hammered Metal Planter",
+  "category": "Vases & Planters",
+  "colour": "Ivory",
+  "colour_hex": "#EDE4D3",
+  "material": "brushed metal",
+  "styles": [
+   "classic",
+   "modern"
+  ],
+  "rooms": [
+   "entryway",
+   "workspace"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 1699,
+  "stock": 24,
+  "new": false,
+  "bestseller": true,
+  "description": "Hammered Metal Planter in ivory, crafted from brushed metal. A classic piece that suits the entryway; a good pick for housewarming.",
+  "images": [
+   "/img/mm-025-1.svg",
+   "/img/mm-025-2.svg"
+  ]
+ },
+ {
+  "id": "mm-026",
+  "kind": "planter",
+  "name": "Hammered Metal Planter",
+  "category": "Vases & Planters",
+  "colour": "Sand",
+  "colour_hex": "#D2BC98",
+  "material": "brushed metal",
+  "styles": [
+   "classic",
+   "modern"
+  ],
+  "rooms": [
+   "entryway",
+   "workspace"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 1899,
+  "stock": 9,
+  "new": false,
+  "bestseller": false,
+  "description": "Hammered Metal Planter in sand, crafted from brushed metal. A classic piece that suits the entryway; a good pick for housewarming.",
+  "images": [
+   "/img/mm-026-1.svg",
+   "/img/mm-026-2.svg"
+  ]
+ },
+ {
+  "id": "mm-027",
+  "kind": "planter",
+  "name": "Hammered Metal Planter",
+  "category": "Vases & Planters",
+  "colour": "Golden",
+  "colour_hex": "#C9A24B",
+  "material": "brushed metal",
+  "styles": [
+   "classic",
+   "modern"
+  ],
+  "rooms": [
+   "entryway",
+   "workspace"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 899,
+  "stock": 27,
+  "new": true,
+  "bestseller": false,
+  "description": "Hammered Metal Planter in golden, crafted from brushed metal. A classic piece that suits the entryway; a good pick for housewarming.",
+  "images": [
+   "/img/mm-027-1.svg",
+   "/img/mm-027-2.svg"
+  ]
+ },
+ {
+  "id": "mm-028",
+  "kind": "planter",
+  "name": "Hammered Metal Planter",
+  "category": "Vases & Planters",
+  "colour": "Sage",
+  "colour_hex": "#A9B79B",
+  "material": "brushed metal",
+  "styles": [
+   "classic",
+   "modern"
+  ],
+  "rooms": [
+   "entryway",
+   "workspace"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 1499,
+  "stock": 33,
+  "new": true,
+  "bestseller": false,
+  "description": "Hammered Metal Planter in sage, crafted from brushed metal. A classic piece that suits the entryway; a good pick for housewarming.",
+  "images": [
+   "/img/mm-028-1.svg",
+   "/img/mm-028-2.svg"
+  ]
+ },
+ {
+  "id": "mm-029",
+  "kind": "lamp",
+  "name": "Linen Shade Table Lamp",
+  "category": "Lighting",
+  "colour": "Cocoa",
+  "colour_hex": "#6B5144",
+  "material": "linen and wood",
+  "styles": [
+   "classic",
+   "minimal"
+  ],
+  "rooms": [
+   "bedroom",
+   "living room"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 1599,
+  "stock": 24,
+  "new": false,
+  "bestseller": false,
+  "description": "Linen Shade Table Lamp in cocoa, crafted from linen and wood. A classic piece that suits the bedroom; a good pick for housewarming.",
+  "images": [
+   "/img/mm-029-1.svg",
+   "/img/mm-029-2.svg"
+  ]
+ },
+ {
+  "id": "mm-030",
+  "kind": "lamp",
+  "name": "Linen Shade Table Lamp",
+  "category": "Lighting",
+  "colour": "Golden",
+  "colour_hex": "#C9A24B",
+  "material": "linen and wood",
+  "styles": [
+   "classic",
+   "minimal"
+  ],
+  "rooms": [
+   "bedroom",
+   "living room"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 2899,
+  "stock": 4,
+  "new": true,
+  "bestseller": false,
+  "description": "Linen Shade Table Lamp in golden, crafted from linen and wood. A classic piece that suits the bedroom; a good pick for housewarming.",
+  "images": [
+   "/img/mm-030-1.svg",
+   "/img/mm-030-2.svg"
+  ]
+ },
+ {
+  "id": "mm-031",
+  "kind": "lamp",
+  "name": "Linen Shade Table Lamp",
+  "category": "Lighting",
+  "colour": "Sage",
+  "colour_hex": "#A9B79B",
+  "material": "linen and wood",
+  "styles": [
+   "classic",
+   "minimal"
+  ],
+  "rooms": [
+   "bedroom",
+   "living room"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 2199,
+  "stock": 37,
+  "new": false,
+  "bestseller": false,
+  "description": "Linen Shade Table Lamp in sage, crafted from linen and wood. A classic piece that suits the bedroom; a good pick for housewarming.",
+  "images": [
+   "/img/mm-031-1.svg",
+   "/img/mm-031-2.svg"
+  ]
+ },
+ {
+  "id": "mm-032",
+  "kind": "lamp",
+  "name": "Linen Shade Table Lamp",
+  "category": "Lighting",
+  "colour": "Sky Blue",
+  "colour_hex": "#9DB8CC",
+  "material": "linen and wood",
+  "styles": [
+   "classic",
+   "minimal"
+  ],
+  "rooms": [
+   "bedroom",
+   "living room"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 2099,
+  "stock": 8,
+  "new": false,
+  "bestseller": false,
+  "description": "Linen Shade Table Lamp in sky blue, crafted from linen and wood. A classic piece that suits the bedroom; a good pick for housewarming.",
+  "images": [
+   "/img/mm-032-1.svg",
+   "/img/mm-032-2.svg"
+  ]
+ },
+ {
+  "id": "mm-033",
+  "kind": "pendant",
+  "name": "Rattan Dome Pendant",
+  "category": "Lighting",
+  "colour": "Sky Blue",
+  "colour_hex": "#9DB8CC",
+  "material": "rattan",
+  "styles": [
+   "boho",
+   "japandi"
+  ],
+  "rooms": [
+   "dining",
+   "living room"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 4299,
+  "stock": 35,
+  "new": false,
+  "bestseller": true,
+  "description": "Rattan Dome Pendant in sky blue, crafted from rattan. A boho piece that suits the dining; a good pick for housewarming.",
+  "images": [
+   "/img/mm-033-1.svg",
+   "/img/mm-033-2.svg"
+  ]
+ },
+ {
+  "id": "mm-034",
+  "kind": "pendant",
+  "name": "Rattan Dome Pendant",
+  "category": "Lighting",
+  "colour": "Sand",
+  "colour_hex": "#D2BC98",
+  "material": "rattan",
+  "styles": [
+   "boho",
+   "japandi"
+  ],
+  "rooms": [
+   "dining",
+   "living room"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 2899,
+  "stock": 28,
+  "new": false,
+  "bestseller": true,
+  "description": "Rattan Dome Pendant in sand, crafted from rattan. A boho piece that suits the dining; a good pick for housewarming.",
+  "images": [
+   "/img/mm-034-1.svg",
+   "/img/mm-034-2.svg"
+  ]
+ },
+ {
+  "id": "mm-035",
+  "kind": "pendant",
+  "name": "Rattan Dome Pendant",
+  "category": "Lighting",
+  "colour": "Golden",
+  "colour_hex": "#C9A24B",
+  "material": "rattan",
+  "styles": [
+   "boho",
+   "japandi"
+  ],
+  "rooms": [
+   "dining",
+   "living room"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 4299,
+  "stock": 4,
+  "new": false,
+  "bestseller": false,
+  "description": "Rattan Dome Pendant in golden, crafted from rattan. A boho piece that suits the dining; a good pick for housewarming.",
+  "images": [
+   "/img/mm-035-1.svg",
+   "/img/mm-035-2.svg"
+  ]
+ },
+ {
+  "id": "mm-036",
+  "kind": "pendant",
+  "name": "Rattan Dome Pendant",
+  "category": "Lighting",
+  "colour": "Sage",
+  "colour_hex": "#A9B79B",
+  "material": "rattan",
+  "styles": [
+   "boho",
+   "japandi"
+  ],
+  "rooms": [
+   "dining",
+   "living room"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 4099,
+  "stock": 25,
+  "new": false,
+  "bestseller": false,
+  "description": "Rattan Dome Pendant in sage, crafted from rattan. A boho piece that suits the dining; a good pick for housewarming.",
+  "images": [
+   "/img/mm-036-1.svg",
+   "/img/mm-036-2.svg"
+  ]
+ },
+ {
+  "id": "mm-037",
+  "kind": "lamp",
+  "name": "Brass Reading Lamp",
+  "category": "Lighting",
+  "colour": "Sky Blue",
+  "colour_hex": "#9DB8CC",
+  "material": "brass",
+  "styles": [
+   "modern",
+   "classic"
+  ],
+  "rooms": [
+   "workspace",
+   "bedroom"
+  ],
+  "occasions": [
+   "gifting"
+  ],
+  "price": 2199,
+  "stock": 15,
+  "new": false,
+  "bestseller": false,
+  "description": "Brass Reading Lamp in sky blue, crafted from brass. A modern piece that suits the workspace; a good pick for gifting.",
+  "images": [
+   "/img/mm-037-1.svg",
+   "/img/mm-037-2.svg"
+  ]
+ },
+ {
+  "id": "mm-038",
+  "kind": "lamp",
+  "name": "Brass Reading Lamp",
+  "category": "Lighting",
+  "colour": "Golden",
+  "colour_hex": "#C9A24B",
+  "material": "brass",
+  "styles": [
+   "modern",
+   "classic"
+  ],
+  "rooms": [
+   "workspace",
+   "bedroom"
+  ],
+  "occasions": [
+   "gifting"
+  ],
+  "price": 1799,
+  "stock": 25,
+  "new": false,
+  "bestseller": true,
+  "description": "Brass Reading Lamp in golden, crafted from brass. A modern piece that suits the workspace; a good pick for gifting.",
+  "images": [
+   "/img/mm-038-1.svg",
+   "/img/mm-038-2.svg"
+  ]
+ },
+ {
+  "id": "mm-039",
+  "kind": "lamp",
+  "name": "Brass Reading Lamp",
+  "category": "Lighting",
+  "colour": "Ivory",
+  "colour_hex": "#EDE4D3",
+  "material": "brass",
+  "styles": [
+   "modern",
+   "classic"
+  ],
+  "rooms": [
+   "workspace",
+   "bedroom"
+  ],
+  "occasions": [
+   "gifting"
+  ],
+  "price": 2199,
+  "stock": 15,
+  "new": false,
+  "bestseller": true,
+  "description": "Brass Reading Lamp in ivory, crafted from brass. A modern piece that suits the workspace; a good pick for gifting.",
+  "images": [
+   "/img/mm-039-1.svg",
+   "/img/mm-039-2.svg"
+  ]
+ },
+ {
+  "id": "mm-040",
+  "kind": "lamp",
+  "name": "Brass Reading Lamp",
+  "category": "Lighting",
+  "colour": "Sand",
+  "colour_hex": "#D2BC98",
+  "material": "brass",
+  "styles": [
+   "modern",
+   "classic"
+  ],
+  "rooms": [
+   "workspace",
+   "bedroom"
+  ],
+  "occasions": [
+   "gifting"
+  ],
+  "price": 3099,
+  "stock": 28,
+  "new": false,
+  "bestseller": false,
+  "description": "Brass Reading Lamp in sand, crafted from brass. A modern piece that suits the workspace; a good pick for gifting.",
+  "images": [
+   "/img/mm-040-1.svg",
+   "/img/mm-040-2.svg"
+  ]
+ },
+ {
+  "id": "mm-041",
+  "kind": "mirror",
+  "name": "Arched Wall Mirror",
+  "category": "Wall Art & Mirrors",
+  "colour": "Ivory",
+  "colour_hex": "#EDE4D3",
+  "material": "powder-coated metal",
+  "styles": [
+   "modern",
+   "minimal"
+  ],
+  "rooms": [
+   "entryway",
+   "bedroom"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 2999,
+  "stock": 0,
+  "new": false,
+  "bestseller": false,
+  "description": "Arched Wall Mirror in ivory, crafted from powder-coated metal. A modern piece that suits the entryway; a good pick for housewarming.",
+  "images": [
+   "/img/mm-041-1.svg",
+   "/img/mm-041-2.svg"
+  ]
+ },
+ {
+  "id": "mm-042",
+  "kind": "mirror",
+  "name": "Arched Wall Mirror",
+  "category": "Wall Art & Mirrors",
+  "colour": "Sage",
+  "colour_hex": "#A9B79B",
+  "material": "powder-coated metal",
+  "styles": [
+   "modern",
+   "minimal"
+  ],
+  "rooms": [
+   "entryway",
+   "bedroom"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 5099,
+  "stock": 33,
+  "new": false,
+  "bestseller": false,
+  "description": "Arched Wall Mirror in sage, crafted from powder-coated metal. A modern piece that suits the entryway; a good pick for housewarming.",
+  "images": [
+   "/img/mm-042-1.svg",
+   "/img/mm-042-2.svg"
+  ]
+ },
+ {
+  "id": "mm-043",
+  "kind": "mirror",
+  "name": "Arched Wall Mirror",
+  "category": "Wall Art & Mirrors",
+  "colour": "Sand",
+  "colour_hex": "#D2BC98",
+  "material": "powder-coated metal",
+  "styles": [
+   "modern",
+   "minimal"
+  ],
+  "rooms": [
+   "entryway",
+   "bedroom"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 4699,
+  "stock": 4,
+  "new": true,
+  "bestseller": false,
+  "description": "Arched Wall Mirror in sand, crafted from powder-coated metal. A modern piece that suits the entryway; a good pick for housewarming.",
+  "images": [
+   "/img/mm-043-1.svg",
+   "/img/mm-043-2.svg"
+  ]
+ },
+ {
+  "id": "mm-044",
+  "kind": "mirror",
+  "name": "Arched Wall Mirror",
+  "category": "Wall Art & Mirrors",
+  "colour": "Terracotta",
+  "colour_hex": "#B5654A",
+  "material": "powder-coated metal",
+  "styles": [
+   "modern",
+   "minimal"
+  ],
+  "rooms": [
+   "entryway",
+   "bedroom"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 5099,
+  "stock": 11,
+  "new": false,
+  "bestseller": false,
+  "description": "Arched Wall Mirror in terracotta, crafted from powder-coated metal. A modern piece that suits the entryway; a good pick for housewarming.",
+  "images": [
+   "/img/mm-044-1.svg",
+   "/img/mm-044-2.svg"
+  ]
+ },
+ {
+  "id": "mm-045",
+  "kind": "art",
+  "name": "Abstract Sun Print",
+  "category": "Wall Art & Mirrors",
+  "colour": "Golden",
+  "colour_hex": "#C9A24B",
+  "material": "cotton paper",
+  "styles": [
+   "minimal",
+   "modern",
+   "japandi"
+  ],
+  "rooms": [
+   "living room",
+   "bedroom",
+   "workspace"
+  ],
+  "occasions": [
+   "gifting",
+   "housewarming"
+  ],
+  "price": 1199,
+  "stock": 18,
+  "new": false,
+  "bestseller": false,
+  "description": "Abstract Sun Print in golden, crafted from cotton paper. A minimal piece that suits the living room; a good pick for gifting.",
+  "images": [
+   "/img/mm-045-1.svg",
+   "/img/mm-045-2.svg"
+  ]
+ },
+ {
+  "id": "mm-046",
+  "kind": "art",
+  "name": "Abstract Sun Print",
+  "category": "Wall Art & Mirrors",
+  "colour": "Sand",
+  "colour_hex": "#D2BC98",
+  "material": "cotton paper",
+  "styles": [
+   "minimal",
+   "modern",
+   "japandi"
+  ],
+  "rooms": [
+   "living room",
+   "bedroom",
+   "workspace"
+  ],
+  "occasions": [
+   "gifting",
+   "housewarming"
+  ],
+  "price": 1899,
+  "stock": 11,
+  "new": true,
+  "bestseller": false,
+  "description": "Abstract Sun Print in sand, crafted from cotton paper. A minimal piece that suits the living room; a good pick for gifting.",
+  "images": [
+   "/img/mm-046-1.svg",
+   "/img/mm-046-2.svg"
+  ]
+ },
+ {
+  "id": "mm-047",
+  "kind": "art",
+  "name": "Abstract Sun Print",
+  "category": "Wall Art & Mirrors",
+  "colour": "Ivory",
+  "colour_hex": "#EDE4D3",
+  "material": "cotton paper",
+  "styles": [
+   "minimal",
+   "modern",
+   "japandi"
+  ],
+  "rooms": [
+   "living room",
+   "bedroom",
+   "workspace"
+  ],
+  "occasions": [
+   "gifting",
+   "housewarming"
+  ],
+  "price": 1699,
+  "stock": 36,
+  "new": false,
+  "bestseller": false,
+  "description": "Abstract Sun Print in ivory, crafted from cotton paper. A minimal piece that suits the living room; a good pick for gifting.",
+  "images": [
+   "/img/mm-047-1.svg",
+   "/img/mm-047-2.svg"
+  ]
+ },
+ {
+  "id": "mm-048",
+  "kind": "art",
+  "name": "Abstract Sun Print",
+  "category": "Wall Art & Mirrors",
+  "colour": "Sky Blue",
+  "colour_hex": "#9DB8CC",
+  "material": "cotton paper",
+  "styles": [
+   "minimal",
+   "modern",
+   "japandi"
+  ],
+  "rooms": [
+   "living room",
+   "bedroom",
+   "workspace"
+  ],
+  "occasions": [
+   "gifting",
+   "housewarming"
+  ],
+  "price": 1799,
+  "stock": 12,
+  "new": false,
+  "bestseller": true,
+  "description": "Abstract Sun Print in sky blue, crafted from cotton paper. A minimal piece that suits the living room; a good pick for gifting.",
+  "images": [
+   "/img/mm-048-1.svg",
+   "/img/mm-048-2.svg"
+  ]
+ },
+ {
+  "id": "mm-049",
+  "kind": "cushion",
+  "name": "Linen Cushion Cover",
+  "category": "Textiles",
+  "colour": "Cocoa",
+  "colour_hex": "#6B5144",
+  "material": "linen",
+  "styles": [
+   "minimal",
+   "boho",
+   "japandi"
+  ],
+  "rooms": [
+   "living room",
+   "bedroom"
+  ],
+  "occasions": [
+   "gifting",
+   "festive"
+  ],
+  "price": 499,
+  "stock": 33,
+  "new": false,
+  "bestseller": true,
+  "description": "Linen Cushion Cover in cocoa, crafted from linen. A minimal piece that suits the living room; a good pick for gifting.",
+  "images": [
+   "/img/mm-049-1.svg",
+   "/img/mm-049-2.svg"
+  ]
+ },
+ {
+  "id": "mm-050",
+  "kind": "cushion",
+  "name": "Linen Cushion Cover",
+  "category": "Textiles",
+  "colour": "Sand",
+  "colour_hex": "#D2BC98",
+  "material": "linen",
+  "styles": [
+   "minimal",
+   "boho",
+   "japandi"
+  ],
+  "rooms": [
+   "living room",
+   "bedroom"
+  ],
+  "occasions": [
+   "gifting",
+   "festive"
+  ],
+  "price": 399,
+  "stock": 36,
+  "new": false,
+  "bestseller": false,
+  "description": "Linen Cushion Cover in sand, crafted from linen. A minimal piece that suits the living room; a good pick for gifting.",
+  "images": [
+   "/img/mm-050-1.svg",
+   "/img/mm-050-2.svg"
+  ]
+ },
+ {
+  "id": "mm-051",
+  "kind": "cushion",
+  "name": "Linen Cushion Cover",
+  "category": "Textiles",
+  "colour": "Terracotta",
+  "colour_hex": "#B5654A",
+  "material": "linen",
+  "styles": [
+   "minimal",
+   "boho",
+   "japandi"
+  ],
+  "rooms": [
+   "living room",
+   "bedroom"
+  ],
+  "occasions": [
+   "gifting",
+   "festive"
+  ],
+  "price": 399,
+  "stock": 6,
+  "new": true,
+  "bestseller": false,
+  "description": "Linen Cushion Cover in terracotta, crafted from linen. A minimal piece that suits the living room; a good pick for gifting.",
+  "images": [
+   "/img/mm-051-1.svg",
+   "/img/mm-051-2.svg"
+  ]
+ },
+ {
+  "id": "mm-052",
+  "kind": "cushion",
+  "name": "Linen Cushion Cover",
+  "category": "Textiles",
+  "colour": "Ivory",
+  "colour_hex": "#EDE4D3",
+  "material": "linen",
+  "styles": [
+   "minimal",
+   "boho",
+   "japandi"
+  ],
+  "rooms": [
+   "living room",
+   "bedroom"
+  ],
+  "occasions": [
+   "gifting",
+   "festive"
+  ],
+  "price": 399,
+  "stock": 38,
+  "new": true,
+  "bestseller": false,
+  "description": "Linen Cushion Cover in ivory, crafted from linen. A minimal piece that suits the living room; a good pick for gifting.",
+  "images": [
+   "/img/mm-052-1.svg",
+   "/img/mm-052-2.svg"
+  ]
+ },
+ {
+  "id": "mm-053",
+  "kind": "throw",
+  "name": "Boucle Throw Blanket",
+  "category": "Textiles",
+  "colour": "Ivory",
+  "colour_hex": "#EDE4D3",
+  "material": "boucle",
+  "styles": [
+   "modern",
+   "minimal"
+  ],
+  "rooms": [
+   "bedroom",
+   "living room"
+  ],
+  "occasions": [
+   "gifting"
+  ],
+  "price": 2699,
+  "stock": 35,
+  "new": false,
+  "bestseller": false,
+  "description": "Boucle Throw Blanket in ivory, crafted from boucle. A modern piece that suits the bedroom; a good pick for gifting.",
+  "images": [
+   "/img/mm-053-1.svg",
+   "/img/mm-053-2.svg"
+  ]
+ },
+ {
+  "id": "mm-054",
+  "kind": "throw",
+  "name": "Boucle Throw Blanket",
+  "category": "Textiles",
+  "colour": "Cocoa",
+  "colour_hex": "#6B5144",
+  "material": "boucle",
+  "styles": [
+   "modern",
+   "minimal"
+  ],
+  "rooms": [
+   "bedroom",
+   "living room"
+  ],
+  "occasions": [
+   "gifting"
+  ],
+  "price": 1799,
+  "stock": 19,
+  "new": false,
+  "bestseller": false,
+  "description": "Boucle Throw Blanket in cocoa, crafted from boucle. A modern piece that suits the bedroom; a good pick for gifting.",
+  "images": [
+   "/img/mm-054-1.svg",
+   "/img/mm-054-2.svg"
+  ]
+ },
+ {
+  "id": "mm-055",
+  "kind": "throw",
+  "name": "Boucle Throw Blanket",
+  "category": "Textiles",
+  "colour": "Sky Blue",
+  "colour_hex": "#9DB8CC",
+  "material": "boucle",
+  "styles": [
+   "modern",
+   "minimal"
+  ],
+  "rooms": [
+   "bedroom",
+   "living room"
+  ],
+  "occasions": [
+   "gifting"
+  ],
+  "price": 1699,
+  "stock": 11,
+  "new": false,
+  "bestseller": false,
+  "description": "Boucle Throw Blanket in sky blue, crafted from boucle. A modern piece that suits the bedroom; a good pick for gifting.",
+  "images": [
+   "/img/mm-055-1.svg",
+   "/img/mm-055-2.svg"
+  ]
+ },
+ {
+  "id": "mm-056",
+  "kind": "throw",
+  "name": "Boucle Throw Blanket",
+  "category": "Textiles",
+  "colour": "Sand",
+  "colour_hex": "#D2BC98",
+  "material": "boucle",
+  "styles": [
+   "modern",
+   "minimal"
+  ],
+  "rooms": [
+   "bedroom",
+   "living room"
+  ],
+  "occasions": [
+   "gifting"
+  ],
+  "price": 1899,
+  "stock": 18,
+  "new": false,
+  "bestseller": true,
+  "description": "Boucle Throw Blanket in sand, crafted from boucle. A modern piece that suits the bedroom; a good pick for gifting.",
+  "images": [
+   "/img/mm-056-1.svg",
+   "/img/mm-056-2.svg"
+  ]
+ },
+ {
+  "id": "mm-057",
+  "kind": "rug",
+  "name": "Jute Woven Rug",
+  "category": "Textiles",
+  "colour": "Sky Blue",
+  "colour_hex": "#9DB8CC",
+  "material": "jute",
+  "styles": [
+   "boho",
+   "japandi"
+  ],
+  "rooms": [
+   "living room",
+   "bedroom"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 3499,
+  "stock": 11,
+  "new": false,
+  "bestseller": true,
+  "description": "Jute Woven Rug in sky blue, crafted from jute. A boho piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-057-1.svg",
+   "/img/mm-057-2.svg"
+  ]
+ },
+ {
+  "id": "mm-058",
+  "kind": "rug",
+  "name": "Jute Woven Rug",
+  "category": "Textiles",
+  "colour": "Ivory",
+  "colour_hex": "#EDE4D3",
+  "material": "jute",
+  "styles": [
+   "boho",
+   "japandi"
+  ],
+  "rooms": [
+   "living room",
+   "bedroom"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 6899,
+  "stock": 34,
+  "new": true,
+  "bestseller": false,
+  "description": "Jute Woven Rug in ivory, crafted from jute. A boho piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-058-1.svg",
+   "/img/mm-058-2.svg"
+  ]
+ },
+ {
+  "id": "mm-059",
+  "kind": "rug",
+  "name": "Jute Woven Rug",
+  "category": "Textiles",
+  "colour": "Sand",
+  "colour_hex": "#D2BC98",
+  "material": "jute",
+  "styles": [
+   "boho",
+   "japandi"
+  ],
+  "rooms": [
+   "living room",
+   "bedroom"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 3899,
+  "stock": 30,
+  "new": false,
+  "bestseller": false,
+  "description": "Jute Woven Rug in sand, crafted from jute. A boho piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-059-1.svg",
+   "/img/mm-059-2.svg"
+  ]
+ },
+ {
+  "id": "mm-060",
+  "kind": "rug",
+  "name": "Jute Woven Rug",
+  "category": "Textiles",
+  "colour": "Golden",
+  "colour_hex": "#C9A24B",
+  "material": "jute",
+  "styles": [
+   "boho",
+   "japandi"
+  ],
+  "rooms": [
+   "living room",
+   "bedroom"
+  ],
+  "occasions": [
+   "housewarming"
+  ],
+  "price": 4699,
+  "stock": 23,
+  "new": true,
+  "bestseller": false,
+  "description": "Jute Woven Rug in golden, crafted from jute. A boho piece that suits the living room; a good pick for housewarming.",
+  "images": [
+   "/img/mm-060-1.svg",
+   "/img/mm-060-2.svg"
+  ]
+ },
+ {
+  "id": "mm-061",
+  "kind": "bowl",
+  "name": "Stoneware Serving Bowl",
+  "category": "Tableware",
+  "colour": "Sky Blue",
+  "colour_hex": "#9DB8CC",
+  "material": "stoneware",
+  "styles": [
+   "minimal",
+   "japandi"
+  ],
+  "rooms": [
+   "dining"
+  ],
+  "occasions": [
+   "gifting",
+   "festive"
+  ],
+  "price": 1299,
+  "stock": 0,
+  "new": false,
+  "bestseller": false,
+  "description": "Stoneware Serving Bowl in sky blue, crafted from stoneware. A minimal piece that suits the dining; a good pick for gifting.",
+  "images": [
+   "/img/mm-061-1.svg",
+   "/img/mm-061-2.svg"
+  ]
+ },
+ {
+  "id": "mm-062",
+  "kind": "bowl",
+  "name": "Stoneware Serving Bowl",
+  "category": "Tableware",
+  "colour": "Terracotta",
+  "colour_hex": "#B5654A",
+  "material": "stoneware",
+  "styles": [
+   "minimal",
+   "japandi"
+  ],
+  "rooms": [
+   "dining"
+  ],
+  "occasions": [
+   "gifting",
+   "festive"
+  ],
+  "price": 1099,
+  "stock": 10,
+  "new": false,
+  "bestseller": false,
+  "description": "Stoneware Serving Bowl in terracotta, crafted from stoneware. A minimal piece that suits the dining; a good pick for gifting.",
+  "images": [
+   "/img/mm-062-1.svg",
+   "/img/mm-062-2.svg"
+  ]
+ },
+ {
+  "id": "mm-063",
+  "kind": "bowl",
+  "name": "Stoneware Serving Bowl",
+  "category": "Tableware",
+  "colour": "Cocoa",
+  "colour_hex": "#6B5144",
+  "material": "stoneware",
+  "styles": [
+   "minimal",
+   "japandi"
+  ],
+  "rooms": [
+   "dining"
+  ],
+  "occasions": [
+   "gifting",
+   "festive"
+  ],
+  "price": 1399,
+  "stock": 19,
+  "new": true,
+  "bestseller": false,
+  "description": "Stoneware Serving Bowl in cocoa, crafted from stoneware. A minimal piece that suits the dining; a good pick for gifting.",
+  "images": [
+   "/img/mm-063-1.svg",
+   "/img/mm-063-2.svg"
+  ]
+ },
+ {
+  "id": "mm-064",
+  "kind": "bowl",
+  "name": "Stoneware Serving Bowl",
+  "category": "Tableware",
+  "colour": "Sage",
+  "colour_hex": "#A9B79B",
+  "material": "stoneware",
+  "styles": [
+   "minimal",
+   "japandi"
+  ],
+  "rooms": [
+   "dining"
+  ],
+  "occasions": [
+   "gifting",
+   "festive"
+  ],
+  "price": 699,
+  "stock": 11,
+  "new": false,
+  "bestseller": false,
+  "description": "Stoneware Serving Bowl in sage, crafted from stoneware. A minimal piece that suits the dining; a good pick for gifting.",
+  "images": [
+   "/img/mm-064-1.svg",
+   "/img/mm-064-2.svg"
+  ]
+ },
+ {
+  "id": "mm-065",
+  "kind": "mug",
+  "name": "Glazed Mug Set of 2",
+  "category": "Tableware",
+  "colour": "Sage",
+  "colour_hex": "#A9B79B",
+  "material": "glazed ceramic",
+  "styles": [
+   "classic",
+   "minimal"
+  ],
+  "rooms": [
+   "dining",
+   "workspace"
+  ],
+  "occasions": [
+   "gifting"
+  ],
+  "price": 999,
+  "stock": 39,
+  "new": false,
+  "bestseller": false,
+  "description": "Glazed Mug Set of 2 in sage, crafted from glazed ceramic. A classic piece that suits the dining; a good pick for gifting.",
+  "images": [
+   "/img/mm-065-1.svg",
+   "/img/mm-065-2.svg"
+  ]
+ },
+ {
+  "id": "mm-066",
+  "kind": "mug",
+  "name": "Glazed Mug Set of 2",
+  "category": "Tableware",
+  "colour": "Sky Blue",
+  "colour_hex": "#9DB8CC",
+  "material": "glazed ceramic",
+  "styles": [
+   "classic",
+   "minimal"
+  ],
+  "rooms": [
+   "dining",
+   "workspace"
+  ],
+  "occasions": [
+   "gifting"
+  ],
+  "price": 699,
+  "stock": 0,
+  "new": false,
+  "bestseller": false,
+  "description": "Glazed Mug Set of 2 in sky blue, crafted from glazed ceramic. A classic piece that suits the dining; a good pick for gifting.",
+  "images": [
+   "/img/mm-066-1.svg",
+   "/img/mm-066-2.svg"
+  ]
+ },
+ {
+  "id": "mm-067",
+  "kind": "mug",
+  "name": "Glazed Mug Set of 2",
+  "category": "Tableware",
+  "colour": "Cocoa",
+  "colour_hex": "#6B5144",
+  "material": "glazed ceramic",
+  "styles": [
+   "classic",
+   "minimal"
+  ],
+  "rooms": [
+   "dining",
+   "workspace"
+  ],
+  "occasions": [
+   "gifting"
+  ],
+  "price": 499,
+  "stock": 4,
+  "new": false,
+  "bestseller": false,
+  "description": "Glazed Mug Set of 2 in cocoa, crafted from glazed ceramic. A classic piece that suits the dining; a good pick for gifting.",
+  "images": [
+   "/img/mm-067-1.svg",
+   "/img/mm-067-2.svg"
+  ]
+ },
+ {
+  "id": "mm-068",
+  "kind": "mug",
+  "name": "Glazed Mug Set of 2",
+  "category": "Tableware",
+  "colour": "Sand",
+  "colour_hex": "#D2BC98",
+  "material": "glazed ceramic",
+  "styles": [
+   "classic",
+   "minimal"
+  ],
+  "rooms": [
+   "dining",
+   "workspace"
+  ],
+  "occasions": [
+   "gifting"
+  ],
+  "price": 499,
+  "stock": 17,
+  "new": true,
+  "bestseller": false,
+  "description": "Glazed Mug Set of 2 in sand, crafted from glazed ceramic. A classic piece that suits the dining; a good pick for gifting.",
+  "images": [
+   "/img/mm-068-1.svg",
+   "/img/mm-068-2.svg"
+  ]
+ },
+ {
+  "id": "mm-069",
+  "kind": "candle",
+  "name": "Soy Wax Jar Candle",
+  "category": "Candles & Scent",
+  "colour": "Cocoa",
+  "colour_hex": "#6B5144",
+  "material": "soy wax",
+  "styles": [
+   "minimal",
+   "classic"
+  ],
+  "rooms": [
+   "bedroom",
+   "living room",
+   "workspace"
+  ],
+  "occasions": [
+   "gifting",
+   "festive",
+   "housewarming"
+  ],
+  "price": 499,
+  "stock": 5,
+  "new": false,
+  "bestseller": true,
+  "description": "Soy Wax Jar Candle in cocoa, crafted from soy wax. A minimal piece that suits the bedroom; a good pick for gifting.",
+  "images": [
+   "/img/mm-069-1.svg",
+   "/img/mm-069-2.svg"
+  ]
+ },
+ {
+  "id": "mm-070",
+  "kind": "candle",
+  "name": "Soy Wax Jar Candle",
+  "category": "Candles & Scent",
+  "colour": "Ivory",
+  "colour_hex": "#EDE4D3",
+  "material": "soy wax",
+  "styles": [
+   "minimal",
+   "classic"
+  ],
+  "rooms": [
+   "bedroom",
+   "living room",
+   "workspace"
+  ],
+  "occasions": [
+   "gifting",
+   "festive",
+   "housewarming"
+  ],
+  "price": 399,
+  "stock": 19,
+  "new": true,
+  "bestseller": true,
+  "description": "Soy Wax Jar Candle in ivory, crafted from soy wax. A minimal piece that suits the bedroom; a good pick for gifting.",
+  "images": [
+   "/img/mm-070-1.svg",
+   "/img/mm-070-2.svg"
+  ]
+ },
+ {
+  "id": "mm-071",
+  "kind": "candle",
+  "name": "Soy Wax Jar Candle",
+  "category": "Candles & Scent",
+  "colour": "Sky Blue",
+  "colour_hex": "#9DB8CC",
+  "material": "soy wax",
+  "styles": [
+   "minimal",
+   "classic"
+  ],
+  "rooms": [
+   "bedroom",
+   "living room",
+   "workspace"
+  ],
+  "occasions": [
+   "gifting",
+   "festive",
+   "housewarming"
+  ],
+  "price": 599,
+  "stock": 36,
+  "new": false,
+  "bestseller": false,
+  "description": "Soy Wax Jar Candle in sky blue, crafted from soy wax. A minimal piece that suits the bedroom; a good pick for gifting.",
+  "images": [
+   "/img/mm-071-1.svg",
+   "/img/mm-071-2.svg"
+  ]
+ },
+ {
+  "id": "mm-072",
+  "kind": "candle",
+  "name": "Soy Wax Jar Candle",
+  "category": "Candles & Scent",
+  "colour": "Golden",
+  "colour_hex": "#C9A24B",
+  "material": "soy wax",
+  "styles": [
+   "minimal",
+   "classic"
+  ],
+  "rooms": [
+   "bedroom",
+   "living room",
+   "workspace"
+  ],
+  "occasions": [
+   "gifting",
+   "festive",
+   "housewarming"
+  ],
+  "price": 799,
+  "stock": 20,
+  "new": false,
+  "bestseller": true,
+  "description": "Soy Wax Jar Candle in golden, crafted from soy wax. A minimal piece that suits the bedroom; a good pick for gifting.",
+  "images": [
+   "/img/mm-072-1.svg",
+   "/img/mm-072-2.svg"
+  ]
+ },
+ {
+  "id": "mm-073",
+  "kind": "candle",
+  "name": "Ceramic Oil Diffuser",
+  "category": "Candles & Scent",
+  "colour": "Sky Blue",
+  "colour_hex": "#9DB8CC",
+  "material": "ceramic",
+  "styles": [
+   "japandi",
+   "modern"
+  ],
+  "rooms": [
+   "bedroom",
+   "workspace"
+  ],
+  "occasions": [
+   "gifting"
+  ],
+  "price": 1899,
+  "stock": 15,
+  "new": false,
+  "bestseller": true,
+  "description": "Ceramic Oil Diffuser in sky blue, crafted from ceramic. A japandi piece that suits the bedroom; a good pick for gifting.",
+  "images": [
+   "/img/mm-073-1.svg",
+   "/img/mm-073-2.svg"
+  ]
+ },
+ {
+  "id": "mm-074",
+  "kind": "candle",
+  "name": "Ceramic Oil Diffuser",
+  "category": "Candles & Scent",
+  "colour": "Ivory",
+  "colour_hex": "#EDE4D3",
+  "material": "ceramic",
+  "styles": [
+   "japandi",
+   "modern"
+  ],
+  "rooms": [
+   "bedroom",
+   "workspace"
+  ],
+  "occasions": [
+   "gifting"
+  ],
+  "price": 1799,
+  "stock": 30,
+  "new": false,
+  "bestseller": false,
+  "description": "Ceramic Oil Diffuser in ivory, crafted from ceramic. A japandi piece that suits the bedroom; a good pick for gifting.",
+  "images": [
+   "/img/mm-074-1.svg",
+   "/img/mm-074-2.svg"
+  ]
+ },
+ {
+  "id": "mm-075",
+  "kind": "candle",
+  "name": "Ceramic Oil Diffuser",
+  "category": "Candles & Scent",
+  "colour": "Sage",
+  "colour_hex": "#A9B79B",
+  "material": "ceramic",
+  "styles": [
+   "japandi",
+   "modern"
+  ],
+  "rooms": [
+   "bedroom",
+   "workspace"
+  ],
+  "occasions": [
+   "gifting"
+  ],
+  "price": 1699,
+  "stock": 22,
+  "new": false,
+  "bestseller": false,
+  "description": "Ceramic Oil Diffuser in sage, crafted from ceramic. A japandi piece that suits the bedroom; a good pick for gifting.",
+  "images": [
+   "/img/mm-075-1.svg",
+   "/img/mm-075-2.svg"
+  ]
+ },
+ {
+  "id": "mm-076",
+  "kind": "candle",
+  "name": "Ceramic Oil Diffuser",
+  "category": "Candles & Scent",
+  "colour": "Terracotta",
+  "colour_hex": "#B5654A",
+  "material": "ceramic",
+  "styles": [
+   "japandi",
+   "modern"
+  ],
+  "rooms": [
+   "bedroom",
+   "workspace"
+  ],
+  "occasions": [
+   "gifting"
+  ],
+  "price": 1599,
+  "stock": 11,
+  "new": false,
+  "bestseller": false,
+  "description": "Ceramic Oil Diffuser in terracotta, crafted from ceramic. A japandi piece that suits the bedroom; a good pick for gifting.",
+  "images": [
+   "/img/mm-076-1.svg",
+   "/img/mm-076-2.svg"
+  ]
+ }
+]

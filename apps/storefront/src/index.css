@@ -1,0 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500&family=Inter:wght@400;500&display=swap');
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-cream text-cocoa font-sans}
+.arch{border-radius:999px 999px 0 0}.blob{border-radius:48% 52% 45% 55%/55% 45% 55% 45%}.oval{border-radius:50%}
+.btn{@apply inline-block rounded-full bg-cocoa text-cream px-6 py-3 text-sm transition hover:bg-gold hover:text-cocoa}
+.btn2{@apply inline-block rounded-full border border-cocoa px-6 py-3 text-sm transition hover:bg-cocoa hover:text-cream}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}.rise{animation:rise .7s ease both}
