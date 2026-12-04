@@ -1,5 +1,7 @@
 # Morrow & Muse (demo home-decor store, fictional, not for sale) 
-LINK - https://morrow-muse-17q3.onrender.com/
+
+https://morrow-and-muse-storefront.onrender.com/
+
 Backend: `cd services/api && pip install -r requirements.txt && uvicorn main:app --reload`  (set ANTHROPIC_API_KEY for LLM intent/replies; works without it via rule-based fallback)
 Frontend: `cd apps/storefront && npm i && npm run dev`  (proxies /api to :8000)
 Catalogue: `python data/gen.py` regenerates 64 products + SVG images. Replace `images` in services/api/data/catalogue.json with real photos.
